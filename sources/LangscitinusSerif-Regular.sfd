@@ -22,7 +22,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1156455862
-ModificationTime: 1795446373
+ModificationTime: 1796038503
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -1031,7 +1031,7 @@ EndFPST
 ChainSub2: coverage "'ccmp' Glyph Composition/Decomposition lookup 23 contextual 0" 0 0 0 1
  1 0 1
   Coverage: 19 i j uni0249 uni0268
-  FCoverage: 211 gravecomb acutecomb uni0302 tildecomb uni0304 uni0306 uni0307 uni0308 hookabovecomb uni030A uni030B uni030C uni030D uni030E uni030F uni0310 uni0311 uni0312 uni0313 uni0314 uni0315 uni031A uni0351 uni0357 uni0358
+  FCoverage: 243 gravecomb acutecomb uni0302 tildecomb uni0304 uni0306 uni0307 uni0308 hookabovecomb uni030A uni030B uni030C uni030D uni030E uni030F uni0310 uni0311 uni0312 uni0313 uni0314 uni0315 uni031A uni0351 uni0357 uni0358 uni1DC4 uni1DC5 uni1DC6 uni1DC7
  1
   SeqLookup: 0 "Single Substitution lookup 24"
 EndFPST
@@ -1050,20 +1050,20 @@ ChainSub2: coverage "'frac' Diagonal Fractions lookup 4 contextual 0" 0 0 0 1
   SeqLookup: 0 "Single Substitution lookup 2"
 EndFPST
 LangName: 1033 "Copyright +AKkA 2012-2019 The Libertinus Project Authors." "" "" "6.11;ALIF;LibertinusSerif-Regular" "" "Version 6.11" "" "" "Khaled Hosny" "Philipp H. Poll" "" "https://github.com/alif-type/libertinus" "http://www.linuxlibertine.org" "This Font Software is licensed under the SIL Open Font License, Version 1.1." "https://scripts.sil.org/OFL"
-OtfFeatName: 'ss07' 1033 "Swap 'Eng' forms"
-OtfFeatName: 'ss06' 1033 "Swash '&'"
-OtfFeatName: 'ss05' 1033 "Crossed 'W'"
-OtfFeatName: 'ss04' 1033 "Upper case 'double s' to two 'S'"
-OtfFeatName: 'ss03' 1033 "'double s' to two 's'"
-OtfFeatName: 'ss02' 1033 "Swashy 'J' 'K' 'R'"
 OtfFeatName: 'ss01' 1033 "Low diaeresis on 'A', 'E', 'O'"
+OtfFeatName: 'ss02' 1033 "Swashy 'J' 'K' 'R'"
+OtfFeatName: 'ss03' 1033 "'double s' to two 's'"
+OtfFeatName: 'ss04' 1033 "Upper case 'double s' to two 'S'"
+OtfFeatName: 'ss05' 1033 "Crossed 'W'"
+OtfFeatName: 'ss06' 1033 "Swash '&'"
+OtfFeatName: 'ss07' 1033 "Swap 'Eng' forms"
 Encoding: UnicodeFull
 UnicodeInterp: none
 NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 266 19 14
+WinInfo: 7600 19 14
 BeginPrivate: 10
 BlueValues 47 [-12 0 429 442 460 472 600 610 645 658 688 698]
 OtherBlues 11 [-238 -227]
@@ -53246,7 +53246,7 @@ StartChar: uni1DC4
 Encoding: 7620 7620 1253
 Width: 0
 GlyphClass: 4
-Flags: MW
+Flags: MWO
 HStem: 422 50<-317.5 -314 -314 -215 -323 -165>
 VStem: -336 262<452 576.5>
 AnchorPoint: "Anchor-7" -213 516 basemark 0
